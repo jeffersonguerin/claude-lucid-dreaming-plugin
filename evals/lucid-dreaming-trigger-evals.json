@@ -1,0 +1,23 @@
+[
+  {"query": "audita minha memória do Claude Code, acho que tem coisa desatualizada no MEMORY.md desse projeto", "should_trigger": true},
+  {"query": "roda um dream autônomo nas minhas memórias, modo proposal-only, e me diz o que tá stale", "should_trigger": true},
+  {"query": "esquece o que você anotou sobre o endpoint de pagamento, mudou tudo e a memória antiga vai te confundir", "should_trigger": true},
+  {"query": "meu MEMORY.md tá com 400 linhas e parece que tem segredo de cliente ali dentro, dá uma revisada", "should_trigger": true},
+  {"query": "consolida o que você aprendeu nessa sessão pra próxima, mas só o que for durável, sem status temporário", "should_trigger": true},
+  {"query": "set up a scheduled review of the /memories directory to prune contradictions weekly", "should_trigger": true},
+  {"query": "the auto memory has a note saying we use npm but we switched to pnpm months ago — fix the memory", "should_trigger": true},
+  {"query": "review what claude has been saving about this repo across sessions and flag anything sensitive", "should_trigger": true},
+  {"query": "I want claude to forget the old deploy process it memorized, we don't use Railway hobby anymore", "should_trigger": true},
+  {"query": "instala o hook de Stop que avisa quando uma revisão de memória tá atrasada", "should_trigger": true},
+
+  {"query": "remember to add input validation on the API handler before we merge this PR", "should_trigger": false},
+  {"query": "eu esqueci como essa função de retry funciona, pode me explicar o fluxo?", "should_trigger": false},
+  {"query": "vamos dar um dream up num design de API novo pro módulo de cobrança", "should_trigger": false},
+  {"query": "adiciona uma regra no CLAUDE.md do projeto: sempre rodar make lint antes de commitar", "should_trigger": false},
+  {"query": "implementa uma feature de memória pro meu app: um cache LRU que lembra as últimas 100 buscas do usuário", "should_trigger": false},
+  {"query": "configura a memory tool da API num agente que eu tô construindo com o SDK, qual o tool type certo?", "should_trigger": false},
+  {"query": "limpa esse arquivo de log gigante, tá cheio de entrada duplicada e stale", "should_trigger": false},
+  {"query": "remember the milk, eggs and coffee — monta uma lista de compras pra mim", "should_trigger": false},
+  {"query": "esse subagente read-only que montei pra review de código tá certo? olha o frontmatter", "should_trigger": false},
+  {"query": "o usuário do meu sistema quer poder deletar as memórias dele por LGPD, como modelo isso no Postgres?", "should_trigger": false}
+]

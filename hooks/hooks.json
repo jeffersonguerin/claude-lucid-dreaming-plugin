@@ -1,0 +1,13 @@
+{
+  "Stop": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/memory-review-hook.sh",
+          "timeout": 30
+        }
+      ]
+    }
+  ]
+}

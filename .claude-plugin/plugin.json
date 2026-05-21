@@ -1,0 +1,17 @@
+{
+  "name": "lucid-dreaming",
+  "version": "0.1.0",
+  "description": "Deliberate review and autonomous maintenance of Claude's local memory state (Claude Code auto memory + memory tool /memories). Provides a slash command, an opt-in Stop hook, and an autonomous dream loop with a scored gate before any direct edit.",
+  "author": {
+    "name": "Jefferson Guerin"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "memory",
+    "auto-memory",
+    "memory-tool",
+    "audit",
+    "consolidation",
+    "claude-code"
+  ]
+}

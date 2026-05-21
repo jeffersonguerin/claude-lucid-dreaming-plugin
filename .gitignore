@@ -1,0 +1,17 @@
+# Development artifacts not part of the plugin
+.skill-creator-patched/
+lucid-dreaming-workspace/
+run_loop.log
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python cache (from skill-creator runs)
+__pycache__/
+*.pyc
+*.pyo
